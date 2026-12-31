@@ -1,0 +1,986 @@
+[
+  {
+    "round": 1,
+    "resourceId": "XI-ROOT",
+    "version": "0.1.0",
+    "title": "根",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.1.0/root.html",
+        "sha256": "7a31ea987222b5596665a39d58985cf57ad333db827ea7fd10e9f22a90014c4a",
+        "bytes": 286454,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.1.0/native/record.json",
+        "sha256": "0626e3e0a39412de53c4b1cf1edaeb44931f0d276c8fb673a1ddbea54d73d2fd",
+        "bytes": 4572,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.1.0/index.json",
+        "sha256": "9023f70e723d69e906250d99ec8ffa676e38e5b6261dad7a6cb06f17fe0b90c1",
+        "bytes": 3720,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 2,
+    "resourceId": "XI-ROOT",
+    "version": "0.2.0",
+    "title": "根 · 三向反馈",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.2.0/root.html",
+        "sha256": "b37a285be2691d156fca7caca88179fb8e525ae37b56ed9bab88f75578c1db03",
+        "bytes": 306612,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.2.0/native/record.json",
+        "sha256": "edb224aa32bd0b28437a0339314e2952502e632d2625845c581afff853b7ab0b",
+        "bytes": 6541,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.2.0/index.json",
+        "sha256": "43f675b295282e8dcd511b8ebe95c3d0b0c1cca8ba962d6effa4cf0a9313e58e",
+        "bytes": 4661,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 3,
+    "resourceId": "XI-ROOT",
+    "version": "0.3.0",
+    "title": "长夜之后",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.3.0/root.html",
+        "sha256": "4d7641d3140c05576e2453b5c1173f723f332b2e391f104eb12df4a78fe9eb53",
+        "bytes": 271651,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.3.0/native/record.json",
+        "sha256": "1609a2a2a40bffb12bae506b6970a4737f994b3687d5697307edb00a5f67b044",
+        "bytes": 5056,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.3.0/index.json",
+        "sha256": "374a9e3bbe29af64a86c8012ebc48d77c9e6174f5c42c2e3a2e5247bef0d51f2",
+        "bytes": 4083,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 4,
+    "resourceId": "XI-ROOT",
+    "version": "0.4.0",
+    "title": "各自前行",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.4.0/root.html",
+        "sha256": "0398ffc40bdf8f4771ed2af6fe162deaa9617602c90f09d3b5ddde3bfc7180ac",
+        "bytes": 388831,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.4.0/native/record.json",
+        "sha256": "1cb55bde81c7abc8c1c26a338c66f3bc20e738fc8b939a1a2240ebf8dbe5cae0",
+        "bytes": 5174,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.4.0/index.json",
+        "sha256": "3da113743aaa36d5cccc63a16089d923edc09e433e49b6d306bee7d721bcfb55",
+        "bytes": 4371,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 5,
+    "resourceId": "XI-ROOT",
+    "version": "0.5.0",
+    "title": "谁在应声？",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.5.0/root.html",
+        "sha256": "758261e5df7fe51ced97c59bf90ed0ed35114c4655cf20fa7b2eaab391766bbd",
+        "bytes": 397247,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.5.0/native/record.json",
+        "sha256": "b0c97ca30ff915d89ee710040321eb587f27f6eb7d4b9ca4ed52d6b328b8040c",
+        "bytes": 5688,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.5.0/index.json",
+        "sha256": "4bafc313735c39d8545de8c1310cd4d01871ded5c625100c82c308c6abfb73ad",
+        "bytes": 4715,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 6,
+    "resourceId": "XI-ROOT",
+    "version": "0.6.0",
+    "title": "涟漪",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.6.0/root.html",
+        "sha256": "da0b6668bde4b566f403fba346cd51064e268d8933c7ecb4252297896a5771cb",
+        "bytes": 909108,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.6.0/native/record.json",
+        "sha256": "9c0f3b5a7b36cd511a156661c8273348dd6886151c16b12e0db4e019bcd88eb1",
+        "bytes": 6511,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.6.0/index.json",
+        "sha256": "306a703b6a4cf71f70267ef1b95a2926bbc6a19d1850e0f9a55de408672a7e03",
+        "bytes": 6048,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 7,
+    "resourceId": "XI-ROOT",
+    "version": "0.7.0",
+    "title": "凝望",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.7.0/root.html",
+        "sha256": "6e13d2a173d0e25d00f6c299fba395ce8380aac7da7dc6f031414d8b0e4413b9",
+        "bytes": 839653,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.7.0/native/record.json",
+        "sha256": "1f880645b360cc9c17dc9322c278b1f07dae177c93200ef26c4531dba5b0b5cf",
+        "bytes": 5587,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.7.0/index.json",
+        "sha256": "f4db56c665455c540715543a9d1bc304542bce2db165dded6c86cabc5bfba570",
+        "bytes": 6286,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 8,
+    "resourceId": "XI-ROOT",
+    "version": "0.8.0",
+    "title": "重逢",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.8.0/root.html",
+        "sha256": "bf8ef907557691c790a2290a713707ce1ada7be41e667a9dd4c8dfdc4bb7fa3b",
+        "bytes": 868094,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.8.0/native/record.json",
+        "sha256": "79d28d3ce60e87795b5c40bbdfce4d190a641f22dc50d937307ea25054f1fc28",
+        "bytes": 4998,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.8.0/index.json",
+        "sha256": "c101ed81362aa3d542dfbecd4dfc711eb5535975d864bc75677f5da7746dbc38",
+        "bytes": 6701,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 9,
+    "resourceId": "XI-ROOT",
+    "version": "0.9.0",
+    "title": "倾向性",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.9.0/root.html",
+        "sha256": "6a368899efd6d23db291121b9c01d7ccf46f72c3fc82f132acf416b4857d7d53",
+        "bytes": 947308,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.9.0/native/record.json",
+        "sha256": "f7ff41d92e5a1cc1089b783cf74dfd10e41cdfe3378bc31a648e5f4bd5848cb1",
+        "bytes": 4977,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.9.0/index.json",
+        "sha256": "e4b1277df8ca3a1b282bd119a63c1c7b38541b0151e0fc69021b27c89df114e7",
+        "bytes": 6984,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 10,
+    "resourceId": "XI-ROOT",
+    "version": "0.10.0",
+    "title": "念起",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.10.0/root.html",
+        "sha256": "49fc5221b7c7c769a725a23a1efcfd29121f2959586cbd7a8cef82f74bae0979",
+        "bytes": 897972,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.10.0/native/record.json",
+        "sha256": "344475af3496c87c204e28c73875dbb20fa4094b4a2f08aadd7b048bd9192d35",
+        "bytes": 5533,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.10.0/index.json",
+        "sha256": "d19820daaa2d5b5b5a54dbb65f0ab3478a838e593d41afc17cf0b6715ef12488",
+        "bytes": 8159,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 11,
+    "resourceId": "XI-ROOT",
+    "version": "0.11.0",
+    "title": "念生念",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.11.0/root.html",
+        "sha256": "ef1e0e5e936c59152beba7f90edb8b6971db8a90156d91513179325520a433c8",
+        "bytes": 751460,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.11.0/native/record.json",
+        "sha256": "9f73e501fce369334cce013f6e6152f3178122df604dd9a9dc0e0e7945f90f59",
+        "bytes": 6349,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.11.0/index.json",
+        "sha256": "ff9117a17ab169f74c70ffbe20b6a387cf8a6df2c973b1ffc8043b2b4bfabb5a",
+        "bytes": 9987,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 12,
+    "resourceId": "XI-ROOT",
+    "version": "0.12.0",
+    "title": "回眸",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.12.0/root.html",
+        "sha256": "6935fc920f2f1547a42441756e1a5d91202dd39c1d17e841b58cac7e7dc41b0a",
+        "bytes": 718167,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.12.0/native/record.json",
+        "sha256": "53bcbe3b93f07df5934777b55c15ce8f3922f658086516eb26c77b192ee122c0",
+        "bytes": 6081,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.12.0/index.json",
+        "sha256": "7651fcc67342f1a0d323d80d869c4be72a41c298411f2570a6789b1e6bded5e2",
+        "bytes": 10564,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 13,
+    "resourceId": "XI-ROOT",
+    "version": "0.13.0",
+    "title": "换一种看法",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.13.0/root.html",
+        "sha256": "ebab0b7a2185811593a49fb914002a07e903903b2dcd067823fe3edc71514dc6",
+        "bytes": 664089,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.13.0/native/record.json",
+        "sha256": "2805db109258ee600bf7369365373d6a54c67dae335037a8ebe326f4f2555602",
+        "bytes": 5633,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.13.0/index.json",
+        "sha256": "2e52991bbe01c8316f0b981cb16ba475458d95574990eb55fd23f700eba1313b",
+        "bytes": 11451,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 14,
+    "resourceId": "XI-ROOT",
+    "version": "0.14.0",
+    "title": "又 · 参照的萌生",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.14.0/root.html",
+        "sha256": "0a9af4c2645dc407ef1d3190d41f350a240df39b06065e33d180bed8d796bcd6",
+        "bytes": 173866,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.14.0/native/record.json",
+        "sha256": "59053d31ee6c48b716fca95f98cd3a57dafd816399a4fd1522f569f1a03ce822",
+        "bytes": 5154,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.14.0/index.json",
+        "sha256": "9a5ebb3112ffbc523067ad270a21d89b8a3b5f7df6e9cd98dc6abe9511ef9501",
+        "bytes": 11551,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 15,
+    "resourceId": "XI-ROOT",
+    "version": "0.15.0",
+    "title": "一瞬",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.15.0/root.html",
+        "sha256": "e44f5f0d6473f377d8721ed98daab5ad311b4424f5228b686371c276a380d33c",
+        "bytes": 179647,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.15.0/native/record.json",
+        "sha256": "6c45c75d9f7c69dd85aed1828db990bc61ecfde736437e14c5a38a2215ab3c95",
+        "bytes": 4351,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.15.0/index.json",
+        "sha256": "a893064f10b88fb2b20b5e28d1c9289ecfbaec356d7f768e9bc61e69818facb0",
+        "bytes": 11952,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 16,
+    "resourceId": "XI-ROOT",
+    "version": "0.16.0",
+    "title": "未至",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.16.0/root.html",
+        "sha256": "29b179618a4213d01ee94ecaf840205f6bd3bd55178bfbff80b59f339b940766",
+        "bytes": 225859,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.16.0/native/record.json",
+        "sha256": "bfab820188d96b6352ed50053e4868fed724722942e5c6677c0fc25a440dcea4",
+        "bytes": 5414,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.16.0/index.json",
+        "sha256": "f186cf68bc1e97319a15a04e0be3a92ae5d3b08314e936eba2385af817ec3e6f",
+        "bytes": 12395,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 17,
+    "resourceId": "XI-ROOT",
+    "version": "0.17.0",
+    "title": "未穷",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.17.0/root.html",
+        "sha256": "428d9ad8ebd494fe2f081ea8d279862bda8178b1ff202380dcf6faaf19a17001",
+        "bytes": 233152,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.17.0/native/record.json",
+        "sha256": "2a8adff95f511eda9a4981d76648abf27a1a4cba711e06c330594ccf206dc3f5",
+        "bytes": 5343,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.17.0/index.json",
+        "sha256": "93baa02d58341ad7efeeb05c7e1b059d08b5941a83fa0872a97bf48c138bb245",
+        "bytes": 12788,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 18,
+    "resourceId": "XI-ROOT",
+    "version": "0.18.0",
+    "title": "未竟",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.18.0/root.html",
+        "sha256": "9d79f60e099e116f8a47acfeaec91d8ab7991a2f45756a3d37eafec961e05ab0",
+        "bytes": 770302,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.18.0/native/record.json",
+        "sha256": "137c266533a919911676bfb59cb314f91e7dff489711f176d7d8cb34352fde0c",
+        "bytes": 7105,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.18.0/index.json",
+        "sha256": "8abeb292a7f5a9877f5418ac76750691ebfda32141dd63267e98413dabe63a3f",
+        "bytes": 12683,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 19,
+    "resourceId": "XI-ROOT",
+    "version": "0.19.0",
+    "title": "相遇之后",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.19.0/root.html",
+        "sha256": "4f6195753460b9ddc172f33a6c457bb5b11d89dced97fea8ee4e27a5c8b6e12d",
+        "bytes": 738718,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.19.0/native/record.json",
+        "sha256": "8e71e9e8ebf03b367dfd4d93a0db6f43d72bc67686f631913d7003d2b1422400",
+        "bytes": 8966,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.19.0/index.json",
+        "sha256": "c252f8854bff817535d0f8ebbf7c3599ba387955d3306e81677a7e1649c9cdf0",
+        "bytes": 13062,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 20,
+    "resourceId": "XI-ROOT",
+    "version": "0.20.0",
+    "title": "犹有余兴",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.20.0/root.html",
+        "sha256": "a3d93160ec3d4e00959cd6a78802a303978992af10c2e8d6b954e048ea0d6091",
+        "bytes": 834416,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.20.0/native/record.json",
+        "sha256": "a0a0f440244fe25bd079433941a08c261e4aedaec059bb464ba17c2d8bacb9da",
+        "bytes": 9094,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.20.0/index.json",
+        "sha256": "9f8b1b5736fcb1bc63dd3a40381ec45dfb3d9657a4d97448dede6be1bcdd28f6",
+        "bytes": 13456,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 21,
+    "resourceId": "XI-ROOT",
+    "version": "0.21.0",
+    "title": "微澜",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.21.0/root.html",
+        "sha256": "6f3a77798806d25685f2e87fafb866c534bc7cdaeaa1ca2d5256bd4f417f0d93",
+        "bytes": 756002,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.21.0/native/record.json",
+        "sha256": "663307bf72ec3cf76a3f3aeba17e0c516b4168d8517d43a913c74009322cd448",
+        "bytes": 6450,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.21.0/index.json",
+        "sha256": "bd0198b084c2149ab4c26734ca14da82aa0b544d6a211306b0e1448a69ac4820",
+        "bytes": 13811,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 22,
+    "resourceId": "XI-ROOT",
+    "version": "0.22.0",
+    "title": "自在",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.22.0/root.html",
+        "sha256": "ab1d8083977d123d8ce5ae06d3e9843586e8a92576c5e3d37bdcfa82c2b08fca",
+        "bytes": 787999,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.22.0/native/record.json",
+        "sha256": "ac13929f1696b366e7ce66509448f340b1b91f2e6ce0a6254a58423c4a5e20f8",
+        "bytes": 7403,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.22.0/index.json",
+        "sha256": "f77c8c1ab57b439f54f1cc40f6da39fb7815f6ef1147c479fd975560f6cc9e57",
+        "bytes": 14157,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 23,
+    "resourceId": "XI-ROOT",
+    "version": "0.23.0",
+    "title": "起意",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.23.0/root.html",
+        "sha256": "f1895a31791ab8b2771f7e8ca63e33cbb280f82655e3445f3c18506c5b292a3f",
+        "bytes": 808959,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.23.0/native/record.json",
+        "sha256": "1e19e76b2bb5c427292454bd1d98cf4fbbbc6bbaea262131804cc2ec5f09cbd8",
+        "bytes": 8463,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.23.0/index.json",
+        "sha256": "59075dbf122c491fe6ae3dda589b23805b0d8f4ad983005dd016ffb84a3c306d",
+        "bytes": 14524,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  },
+  {
+    "round": 24,
+    "resourceId": "XI-ROOT",
+    "version": "0.24.0",
+    "title": "未然",
+    "publicEntries": {
+      "runtime": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.24.0/root.html",
+        "sha256": "071160e690b36c8717c6bec60203753914f0ed0485d7c51260e4b015b3cd581c",
+        "bytes": 299645,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "native": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.24.0/native/record.json",
+        "sha256": "51e60e08cf6f111916b08e4321940647f8924ab325fc41b5ee451590c17a438e",
+        "bytes": 6347,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      },
+      "index": {
+        "url": "https://echoes.observer/works/XI-ROOT/0.24.0/index.json",
+        "sha256": "c235f17825b3ca3da7e7b39c41b4a6f16201839843941159a2c1252d0d147741",
+        "bytes": 14789,
+        "rightsClass": "mixed-native-or-derived",
+        "allowedActions": [
+          "read",
+          "download"
+        ],
+        "wholeResourceTrainingGrant": false
+      }
+    }
+  }
+]

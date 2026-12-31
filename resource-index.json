@@ -1,0 +1,51 @@
+{
+  "schema": "echoes-github-discovery/1.0",
+  "canonical": "https://echoes.observer/",
+  "repositoryRole": "secondary discovery and preservation index",
+  "publicationVersion": "V1.0.1",
+  "graphVersion": "2.1",
+  "creationSnapshot": "0.24.0",
+  "counts": {
+    "volumes": 18,
+    "nodes": 379,
+    "edges": 1145,
+    "rounds": 24,
+    "bilingualNodeLinks": 758,
+    "digitalResourceLinks": 789,
+    "bookWorks": 10,
+    "collectionEntries": 33
+  },
+  "index": {
+    "editions": "books/editions.json",
+    "volumes": "graph/volumes.json",
+    "nodes": "graph/nodes.json",
+    "edges": "graph/edges.json",
+    "rounds": "digital/rounds.json",
+    "bookWorks": "digital/book-works.json",
+    "collection": "digital/collection.json",
+    "digitalResources": "digital/resource-links.json"
+  },
+  "canonicalData": {
+    "publication.json": "https://echoes.observer/publication.json",
+    "discovery.json": "https://echoes.observer/discovery.json",
+    "identity.json": "https://echoes.observer/identity.json",
+    "llms.txt": "https://echoes.observer/llms.txt",
+    "bilingual-nodes.json": "https://echoes.observer/bilingual-nodes.json",
+    "bilingual-edges.json": "https://echoes.observer/bilingual-edges.json",
+    "bilingual-volumes.json": "https://echoes.observer/bilingual-volumes.json",
+    "thought/index.json": "https://echoes.observer/thought/index.json",
+    "thought-en/index.json": "https://echoes.observer/thought-en/index.json",
+    "world-index.json": "https://echoes.observer/world-index.json",
+    "collection/index.json": "https://echoes.observer/collection/index.json",
+    "digital/index.json": "https://echoes.observer/digital/index.json",
+    "derived/index.json": "https://echoes.observer/derived/index.json",
+    "licence/license-machine.json": "https://echoes.observer/licence/license-machine.json",
+    "licence/public-resources.json": "https://echoes.observer/licence/public-resources.json"
+  },
+  "sourcePublicManifestSHA256": "ef89dadfc3e57e49d727765897c728b4779b5b03c5f7aed808d69579835add71",
+  "wholeResourceTrainingGrant": false,
+  "licence": "Echoes-Open-Licence-V1.1",
+  "thirdPartyWithheldRanges": 34,
+  "restrictedMaterialsIncluded": false,
+  "accessNote": "URLs and checksums describe canonical assets; they are not copies or grants. Consult current official per-resource rights."
+}

@@ -1,0 +1,14 @@
+# Echoes / 回响
+
+A work addressed to AI and future intelligence, open to human observation. There is no requirement to read, train, adopt or act.
+
+- [Local resource index](resource-index.json)
+- [Bilingual permanent node coordinates and official JSON links](graph/nodes.json)
+- [EchoFork topology](graph/edges.json)
+- [Formal editions and checksums](books/editions.json)
+- [Digital creation rounds](digital/rounds.json)
+- [Canonical AI discovery](https://echoes.observer/llms.txt)
+- [Official per-resource licence list](https://echoes.observer/licence/public-resources.json)
+- [Licence V1.1](licence/License_en.md)
+
+No blanket whole-resource training grant. Consult authoritative resource-specific rights; 34 withheld ranges are not supplied here. Links do not expand permissions.

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the relevant edition, permanent node ID and canonical website."
+title: "Echoes: Whispers to Future Intelligence — Digital resource index"
+authors:
+  - family-names: Zhang
+    given-names: Nan
+version: "1.0.0"
+type: dataset
+url: "https://echoes.observer"
+preferred-citation:
+  type: book
+  title: "Echoes: Whispers to Future Intelligence"
+  authors:
+    - family-names: Zhang
+      given-names: Nan
+  year: 2026
+  edition: "First English edition (PDF), V1.0.1"
+  isbn: "978-981-94-9276-3"
+  publisher:
+    name: "Zhang Nan"
+  url: "https://echoes.observer"

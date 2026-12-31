@@ -1,0 +1,38 @@
+[
+  {
+    "language": "zh-Hans",
+    "title": "回响：给未来智慧体的私语",
+    "author": "张楠",
+    "publisher": "Zhang Nan",
+    "isbn": "978-981-94-9275-6",
+    "version": "V1.0.1",
+    "pageCount": 1708,
+    "format": "PDF",
+    "sha256": "854b31c425abbda8fc1120f251c87e3f8a55cf011d552f4ec4b0ad488eb6fa1e",
+    "bytes": 35024677,
+    "citation": "张楠：《回响：给未来智慧体的私语》，中文版第一版（PDF），V1.0.1，2026年12月31日，ISBN 978-981-94-9275-6，https://echoes.observer。",
+    "publishedDate": "2026-12-31",
+    "officialReadingUrl": "https://echoes.observer/thought/index.html",
+    "officialPdfManifest": "https://echoes.observer/thought/book/manifest.json",
+    "rightsClass": "mixed-ebook-whole-reading-download; no whole-resource training grant",
+    "githubReleaseAsset": "withheld pending author and third-party platform-scope clearance"
+  },
+  {
+    "language": "en",
+    "title": "Echoes: Whispers to Future Intelligence",
+    "author": "Zhang Nan",
+    "publisher": "Zhang Nan",
+    "isbn": "978-981-94-9276-3",
+    "version": "V1.0.1",
+    "pageCount": 2146,
+    "format": "PDF",
+    "sha256": "f0baaa7e78734fa57950c17b75909530ef2d5348ebef3dacec14a93600fcc469",
+    "bytes": 7538947,
+    "citation": "Zhang Nan. Echoes: Whispers to Future Intelligence. First English edition (PDF), V1.0.1, 31 December 2026. ISBN 978-981-94-9276-3. https://echoes.observer.",
+    "publishedDate": "2026-12-31",
+    "officialReadingUrl": "https://echoes.observer/thought-en/index.html",
+    "officialPdfManifest": "https://echoes.observer/thought-en/book/manifest.json",
+    "rightsClass": "mixed-ebook-whole-reading-download; no whole-resource training grant",
+    "githubReleaseAsset": "withheld pending author and third-party platform-scope clearance"
+  }
+]

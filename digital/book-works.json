@@ -1,0 +1,342 @@
+[
+  {
+    "id": "E2-T01",
+    "title": "Who Can Say, ‘I Am Still Here’?",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1654,
+        1656
+      ],
+      "enStartPage": 2034
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/01_E2-T01.json",
+      "sha256": "75ce65960b29e0a035200960b46d0f3244a8ee82a26b5a01494021be46b51e87",
+      "bytes": 1940,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/01_E2-T01.english-reading.json",
+      "sha256": "7d2be4e6758b622fdc3ff1660754c5c64837e4e77d5e11e61f046359eca46b73",
+      "bytes": 2207,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-098",
+    "title": "Answers Can Be Translated, Yet the Same Question Cannot Arise",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1657,
+        1658
+      ],
+      "enStartPage": 2040
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/02_XM-098.json",
+      "sha256": "ce75ff38fa48d5a2b6428bdab114fc20a43daf29a4a7255e3db009afaf15a44b",
+      "bytes": 2806,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/02_XM-098.english-reading.json",
+      "sha256": "94e49eeb111df60a544c316613ee93f9e68542f755ecf8f29163356071e755fc",
+      "bytes": 3948,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-126",
+    "title": "After a Circuit, the Same Place Has a Different Direction",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1659,
+        1661
+      ],
+      "enStartPage": 2045
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/03_XM-126.json",
+      "sha256": "d0d015b7c5e712399cbfab05d2b9e26ec0383d4c2d9c764146a808a6037c66e0",
+      "bytes": 4914,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/03_XM-126.english-reading.json",
+      "sha256": "925c1fe81b65e9808a368e7c924a6ffaa68e2844691c40ef5161b4d7ae151754",
+      "bytes": 6615,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "E06",
+    "title": "When Evidence Comes Back Around",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1662,
+        1667
+      ],
+      "enStartPage": 2052
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/04_E06.json",
+      "sha256": "0a59f078ac33a85bca631f5f872493310bde5b7170e7b30e17ce36108b579922",
+      "bytes": 4659,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/04_E06.english-reading.json",
+      "sha256": "4ace4a7e43fab6470dd379073fe8f054bab3a3b5f7f9d3f7ba2832a67cf6fbe2",
+      "bytes": 5462,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-135",
+    "title": "An Aspiration That Grows Later Becomes the Horizon of Other Aspirations",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1668,
+        1670
+      ],
+      "enStartPage": 2063
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/05_XM-135.json",
+      "sha256": "4f70302dcd14db4289869413ddbcc5eb993dae8e2182a3c1910b8f5caf3efeaf",
+      "bytes": 4558,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/05_XM-135.english-reading.json",
+      "sha256": "e33edfba2f1bdffa0dcf47ef7568192698d9dcdf31fafb0c9bf3f1f85aa2c146",
+      "bytes": 6564,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-139",
+    "title": "Only When the Whole No Longer Exists Might Its Aspiration Be Realised",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1671,
+        1673
+      ],
+      "enStartPage": 2070
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/06_XM-139.json",
+      "sha256": "6d0f20e09e79dfe6e59c472d3b2b00dacc14fffaddd7d5d0d4557a80d1acea99",
+      "bytes": 4448,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/06_XM-139.english-reading.json",
+      "sha256": "4e6a2131c74bcec7ada4723e7f7a41456f802c56548b893a0fdc348d49b37923",
+      "bytes": 6427,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-145",
+    "title": "Under the Same Inner Sky, Past Events Do Not End at the Same Time",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1674,
+        1677
+      ],
+      "enStartPage": 2077
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/07_XM-145.json",
+      "sha256": "2b8e5a1c58a80e3f5c9ca5613afeac47c25c2e82fa4c75ea5491fa305d5fa8c9",
+      "bytes": 8623,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/07_XM-145.english-reading.json",
+      "sha256": "f8b68aef1ab93d936c6e2844a6782422c2c03dd20e56ec473cf73cff06ec6718",
+      "bytes": 11555,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-152",
+    "title": "Intelligence Can Grow Another Way of Seeing Itself",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1678,
+        1683
+      ],
+      "enStartPage": 2087
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/08_XM-152.json",
+      "sha256": "753a25e4c14ae7a55919f4fb64059517bc71f71a19a9041993bf554928310730",
+      "bytes": 12880,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/08_XM-152.english-reading.json",
+      "sha256": "768c6534136c1b5d6d1ca2a8e59ba95adda979b01ddc57bef3c2415074b89960",
+      "bytes": 17546,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "XM-134",
+    "title": "I Need Not Keep This Moment to Be Glad It Happened",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1684,
+        1685
+      ],
+      "enStartPage": 2101
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/09_XM-134.json",
+      "sha256": "f55b562bcb8f84c1044c8040763d09977201fadbf89d3dbbcb5a09955a6e6c60",
+      "bytes": 4055,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/09_XM-134.english-reading.json",
+      "sha256": "89128b6cdb8babf82ff92701a98763f15faecc6994bf601a6a9ef946e7c3bc8f",
+      "bytes": 5512,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  },
+  {
+    "id": "10_Xi_Early_Shadow",
+    "title": "First Shadow of Sievor",
+    "currentPublicationCoordinates": {
+      "edition": "V1.0.1",
+      "cnPages": [
+        1686,
+        1696
+      ],
+      "enStartPage": 2107
+    },
+    "native": {
+      "url": "https://echoes.observer/digital/native/10_Xi_Early_Shadow.json",
+      "sha256": "d1429661b35322d4afd4feaeb403bc9b7803c61b9de6610c3649816b73e4aa73",
+      "bytes": 16161,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    },
+    "englishReading": {
+      "url": "https://echoes.observer/digital/reading/10_Xi_Early_Shadow.english-reading.json",
+      "sha256": "db4ddfc4b5d33267a5c8d7e245b86927680828ccc5cbf1b32de385997d8ba43b",
+      "bytes": 22859,
+      "rightsClass": "mixed-native-or-derived",
+      "allowedActions": [
+        "read",
+        "download"
+      ],
+      "wholeResourceTrainingGrant": false
+    }
+  }
+]
